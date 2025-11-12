@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "fZ9xBGqtIzY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\felipe.asilva128\\source\\repos\\ApiLocatem\\ApiLocatem\\ApiLocatem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\felipe.asilva128\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\felipe.asilva128\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

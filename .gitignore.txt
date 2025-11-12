@@ -1,0 +1,14 @@
+# Visual Studio e .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+*.dbmdl
+*.tmp
+*.bak
